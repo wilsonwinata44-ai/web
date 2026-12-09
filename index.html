@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solaris Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Solaris</h1>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Toggle navigation">☰</button>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu &amp; Pricing</a></li>
+                <li><a href="#space-events">Space &amp; Events</a></li>
+                <li><a href="#transport-hours">Transport &amp; Hours</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero / Brand Tagline -->
+        <section id="hero">
+            <div class="hero-content">
+                <p class="meta-info">Business type: Cafes</p>
+                <p class="meta-info">Target customers: Gen Z</p>
+                <h2>We promise , We deliver.</h2>
+            </div>
+            <figure class="hero-image">
+                <img src="images/hero.png" alt="Sunny Solaris café interior with young adults sitting around a wooden table enjoying coffee." width="1200" height="675">
+                <figcaption>Solaris Café Hero Interior</figcaption>
+            </figure>
+        </section>
+
+        <!-- Section 2: About Us -->
+        <section id="about">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <h3>Brand Story</h3>
+                <p>We’re Solaris, a café founded by a group of friends who wanted a cozy place to relax, hang out, and enjoy a good day. As Gen Z ourselves, we understand how nice it is to have a comfortable spot to spend time with friends or simply take a break. Our name, Solaris, was chosen because we thought it sounded cool, and that’s where the story begins. We serve drinks, snacks, and a few hearty food options in a welcoming atmosphere, with friendly service and a focus on consistent quality. At Solaris, there’s always room to hang out and enjoy your day.</p>
+                
+                <h3>Features &amp; Commitments</h3>
+                <p>We provide a cozy and comfortable atmosphere where customers can relax, hang out with friends, and enjoy their day; we offer friendly and welcoming service to help every customer feel comfortable; we are committed to maintaining consistent quality in our drinks, snacks, and hearty food options.</p>
+            </div>
+            <div class="about-images">
+                <figure>
+                    <img src="images/about_1.png" alt="Barista preparing coffee behind a warm wooden counter in Solaris café." width="800" height="450">
+                    <figcaption>Handcrafted Coffee Preparation</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/about_2.png" alt="Solaris Café seating area with comfortable group seating and ambient lights." width="800" height="450">
+                    <figcaption>Cozy Hangout Seating</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Section 3: Menu & Pricing -->
+        <section id="menu">
+            <h2>Menu &amp; Pricing</h2>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+                <button class="filter-btn" data-category="snacks">Snacks &amp; Hearty Food</button>
+            </div>
+
+            <figure class="menu-hero-image">
+                <img src="images/menu_hero.png" alt="An array of Solaris drinks including iced latte, matcha latte, and fruit tea served with french fries and cake." width="1200" height="675">
+                <figcaption>Solaris Signature Offerings</figcaption>
+            </figure>
+
+            <div class="menu-category" data-category="drinks">
+                <h3>Drinks</h3>
+                <figure>
+                    <img src="images/drinks.png" alt="Solaris drinks category feature." width="800" height="450">
+                    <figcaption>Handcrafted Beverages</figcaption>
+                </figure>
+                <ul>
+                    <li>
+                        <strong>Iced Americano</strong> — NT$80
+                        <p>Espresso and water served over ice; sweetness adjustment not applicable; customization options TBC</p>
+                    </li>
+                    <li>
+                        <strong>Latte</strong> — NT$110
+                        <p>Espresso with milk; hot or iced options and alternative milk availability TBC</p>
+                    </li>
+                    <li>
+                        <strong>Matcha Latte</strong> — NT$120
+                        <p>Matcha-based drink with milk; ingredients and hot or iced options TBC</p>
+                    </li>
+                    <li>
+                        <strong>Chocolate Drink</strong> — NT$100
+                        <p>Chocolate-based beverage; ingredients and hot or iced options TBC</p>
+                    </li>
+                    <li>
+                        <strong>Fruit Tea</strong> — NT$90
+                        <p>Fruit-flavored tea; fruit ingredients, seasonal availability, and sweetness adjustments TBC</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category" data-category="snacks">
+                <h3>Snacks &amp; Hearty Food</h3>
+                <figure>
+                    <img src="images/snacks.png" alt="Solaris snacks and hearty food category feature." width="800" height="450">
+                    <figcaption>Snacks &amp; Fresh Eats</figcaption>
+                </figure>
+                <ul>
+                    <li>
+                        <strong>French Fries</strong> — NT$60
+                        <p>Potato snack; serving size, seasonings, and vegetarian suitability TBC</p>
+                    </li>
+                    <li>
+                        <strong>Chicken Nuggets</strong> — NT$70
+                        <p>Chicken snack; serving size, ingredients, and available sauces TBC</p>
+                    </li>
+                    <li>
+                        <strong>Sandwich</strong> — NT$100
+                        <p>Light meal; bread, fillings, and vegetarian options TBC</p>
+                    </li>
+                    <li>
+                        <strong>Pasta</strong> — NT$150
+                        <p>Hearty meal; pasta type, sauce, ingredients, and vegetarian options TBC</p>
+                    </li>
+                    <li>
+                        <strong>Cake of the Day</strong> — NT$100
+                        <p>Dessert; flavor, ingredients, and daily availability TBC</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 4: Space & Events -->
+        <section id="space-events">
+            <h2>Space &amp; Events</h2>
+            
+            <div class="space-features">
+                <h3>Space Features &amp; Rules</h3>
+                <ul>
+                    <li><strong>Seating:</strong> Tables for 2–4 people, with larger groups accommodated subject to availability</li>
+                    <li><strong>Facilities:</strong> Free Wi-Fi, power outlets at selected seats, air conditioning, and customer restrooms</li>
+                    <li><strong>Pet Policy:</strong> Small, well-behaved pets allowed if carried or kept in a pet stroller</li>
+                    <li><strong>Dining Time Limits:</strong> No standard time limit on weekdays, 2-hour limit during busy weekends</li>
+                    <li><strong>Reservations:</strong> Walk-ins welcome, reservations recommended for groups of 5 or more</li>
+                    <li><strong>Outside Food &amp; Drinks:</strong> Outside food and drinks not permitted, except for special dietary needs approved by staff</li>
+                    <li><strong>Noise &amp; Behavior:</strong> Keep conversations at a considerate volume and respect other guests</li>
+                    <li><strong>Group Bookings:</strong> Advance booking required for groups of 6 or more</li>
+                    <li><strong>Accessibility:</strong> Step-free access subject to entrance layout</li>
+                    <li><strong>Parking:</strong> No dedicated parking lot, nearby public parking subject to availability</li>
+                </ul>
+            </div>
+
+            <div class="space-gallery">
+                <figure>
+                    <img src="images/space_1.png" alt="Solaris Seating and Facilities" width="800" height="450">
+                    <figcaption>Flexible Seating &amp; Power Outlets</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/space_2.png" alt="Solaris Pet Friendly Space" width="800" height="450">
+                    <figcaption>Pet-Friendly Atmosphere</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/space_3.png" alt="Solaris Events Space" width="800" height="450">
+                    <figcaption>Board Game &amp; Study Hangouts</figcaption>
+                </figure>
+            </div>
+
+            <div class="events">
+                <h3>Regular Events</h3>
+                <article class="event-card">
+                    <h4>Board Game Hangout</h4>
+                    <p><strong>Frequency:</strong> First Saturday of each month</p>
+                    <p><strong>Time:</strong> 6:00 PM–8:00 PM</p>
+                    <p><strong>Fee and inclusions:</strong> Free registration, with each participant purchasing at least one drink</p>
+                    <p><strong>Maximum participants:</strong> 12</p>
+                    <p><strong>Registration:</strong> Required in advance</p>
+                </article>
+
+                <article class="event-card">
+                    <h4>Student Study Session</h4>
+                    <p><strong>Frequency:</strong> Every Wednesday</p>
+                    <p><strong>Time:</strong> 2:00 PM–5:00 PM</p>
+                    <p><strong>Fee and inclusions:</strong> No event fee, regular menu purchases required</p>
+                    <p><strong>Maximum participants:</strong> 10</p>
+                    <p><strong>Registration:</strong> Required in advance</p>
+                </article>
+
+                <article class="event-card">
+                    <h4>Seasonal Drink Tasting</h4>
+                    <p><strong>Frequency:</strong> Once every three months</p>
+                    <p><strong>Time:</strong> Saturday, 3:00 PM–4:00 PM</p>
+                    <p><strong>Fee and inclusions:</strong> NT$150 per person, including samples of three seasonal drinks</p>
+                    <p><strong>Maximum participants:</strong> 10</p>
+                    <p><strong>Registration:</strong> Required in advance</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section 5: Transport & Hours -->
+        <section id="transport-hours">
+            <h2>Transport &amp; Hours</h2>
+            <div class="location-details">
+                <p><strong>Address:</strong> No. 88, Demo Road, Taichung City, Taiwan</p>
+                <p><strong>Phone:</strong> 04-0000-0000</p>
+                <p><strong>Instagram:</strong> @solariscafedemo</p>
+                <p><strong>Facebook:</strong> @solariscafedemo</p>
+                <p><strong>Opening Hours:</strong> Monday–Friday, 10:00 AM–9:00 PM; Saturday–Sunday, 11:00 AM–10:00 PM</p>
+                <p><strong>Closing Days:</strong> None; open daily</p>
+                <p><strong>How to Get There:</strong> Accessible by public transportation and a short walk from the nearest bus stop (fictional details for class use).</p>
+                <p><strong>Parking:</strong> No dedicated parking lot; visitors are encouraged to use nearby public parking or public transportation.</p>
+            </div>
+
+            <!-- Map Placeholder Box -->
+            <div class="map-placeholder" aria-label="Map location placeholder">
+                <div class="map-placeholder-content">
+                    <span class="map-icon" role="img" aria-label="Location pin">📍</span>
+                    <p class="map-title">Map Placeholder</p>
+                    <p class="map-address">No. 88, Demo Road, Taichung City, Taiwan</p>
+                    <p class="map-note">(Address uses placeholder "Demo Road". Interactive map embed will load when official location coordinates are confirmed.)</p>
+                </div>
+            </div>
+
+            <figure class="storefront-image">
+                <img src="images/storefront.png" alt="Inviting exterior view of Solaris café storefront with wooden trim and large glass windows." width="800" height="450">
+                <figcaption>Solaris Café Storefront</figcaption>
+            </figure>
+        </section>
+
+        <!-- Section 6: FAQ -->
+        <section id="faq">
+            <h2>Frequently Asked Questions &amp; Policies</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h4>Q: Do I need a reservation, or can I walk in?</h4>
+                    <p>A: Walk-ins are welcome when seats are available. Reservations are recommended for larger groups.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: Do you have vegetarian options, and can you accommodate food allergies?</h4>
+                    <p>A: Some items may be suitable for vegetarians. Please ask our staff about ingredients and potential allergens before ordering.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: Are pets allowed in the café?</h4>
+                    <p>A: Well-behaved pets are welcome, provided they remain under their owner's control. Please check with us before visiting.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: What payment methods do you accept?</h4>
+                    <p>A: We accept cash and commonly used electronic payment methods. Please confirm available options with our staff.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: What food and drinks do you offer, and how much do they cost?</h4>
+                    <p>A: Drinks range from NT$80–120, snacks from NT$60–70, sandwiches cost NT$100, pasta costs NT$150, and cake of the day costs NT$100.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q: Is there Wi-Fi, and is there a dining time limit?</h4>
+                    <p>A: Wi-Fi is available for customers. During busy periods, dining time limits may apply to ensure other guests can be seated.</p>
+                </div>
+            </div>
+
+            <div class="policy-notes">
+                <h3>Additional Policy Information</h3>
+                <ul>
+                    <li>Outside food and drinks are generally not permitted, except for special dietary needs with staff approval.</li>
+                    <li>Please keep noise at a considerate level and respect other customers.</li>
+                    <li>Large groups should contact the café in advance to check seating availability.</li>
+                    <li>Wi-Fi, power outlets, and restroom availability should be confirmed with staff.</li>
+                    <li>Please notify the café as early as possible if you need to cancel a reservation.</li>
+                </ul>
+            </div>
+
+            <figure class="faq-image">
+                <img src="images/faq.png" alt="Solaris Decorative FAQ Corner" width="800" height="450">
+                <figcaption>Solaris Cozy Corner</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+
+    <footer>
+        <p>&copy; Solaris Café. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

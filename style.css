@@ -1,0 +1,570 @@
+/* ==========================================================================
+   1. Global Resets & Variables
+   ========================================================================== */
+:root {
+    --primary-color: #E07A5F;       /* Warm Amber / Terracotta */
+    --bg-color: #FDFBF7;            /* Warm Cream */
+    --card-bg: #FFFFFF;             /* Pure White for Cards */
+    --text-color: #2B2D42;          /* Deep Espresso */
+    --muted-color: #81B29A;         /* Soft Sage Green */
+    --border-color: #EAE5D9;        /* Light Beige Border */
+    --font-heading: 'Plus Jakarta Sans', 'Outfit', system-ui, sans-serif;
+    --font-body: 'Inter', 'DM Sans', system-ui, sans-serif;
+    --min-touch-size: 48px;         /* Minimum 48px Touch Target */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;             /* Prevent sideways scrolling */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+figure {
+    margin: 0 0 1.25rem 0;
+    width: 100%;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    color: #6C757D;
+    text-align: center;
+    margin-top: 0.4rem;
+    font-style: italic;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--text-color);
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1.25rem;
+    text-align: center;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+}
+
+section {
+    padding: 2.5rem 1.25rem;
+    max-width: 100%;
+}
+
+/* ==========================================================================
+   2. Header & Navigation (Mobile-First Hamburger Menu)
+   ========================================================================== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(253, 251, 247, 0.95);
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo h1 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    font-weight: 800;
+}
+
+.mobile-menu-toggle {
+    min-width: var(--min-touch-size);
+    min-height: var(--min-touch-size);
+    background: transparent;
+    border: none;
+    font-size: 1.75rem;
+    color: var(--text-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg-color);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+header nav.nav-open {
+    display: block;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0.5rem 0;
+}
+
+header nav ul li a {
+    display: flex;
+    align-items: center;
+    min-height: var(--min-touch-size);
+    padding: 0 1.5rem;
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-bottom: 1px solid rgba(234, 229, 217, 0.5);
+}
+
+header nav ul li:last-child a {
+    border-bottom: none;
+}
+
+header nav ul li a:hover,
+header nav ul li a:active {
+    background-color: rgba(224, 122, 95, 0.1);
+    color: var(--primary-color);
+}
+
+/* ==========================================================================
+   3. Section 1: Hero
+   ========================================================================== */
+#hero {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-top: 2rem;
+}
+
+#hero .hero-content .meta-info {
+    font-size: 0.875rem;
+    color: var(--muted-color);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.25rem;
+}
+
+#hero .hero-content h2 {
+    text-align: left;
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-top: 0.5rem;
+}
+
+#hero .hero-content h2::after {
+    display: none;
+}
+
+/* ==========================================================================
+   4. Section 2: About Us
+   ========================================================================== */
+#about {
+    background-color: var(--card-bg);
+}
+
+#about .about-content h3 {
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    margin: 1.25rem 0 0.5rem;
+}
+
+#about .about-content p {
+    margin-bottom: 1rem;
+    font-size: 0.975rem;
+}
+
+#about .about-images {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* ==========================================================================
+   5. Section 3: Menu & Pricing
+   ========================================================================== */
+.menu-filters {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    min-height: var(--min-touch-size);
+    min-width: var(--min-touch-size);
+    padding: 0 1.25rem;
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-color);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.filter-btn.active, .filter-btn:active {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border-color: var(--primary-color);
+}
+
+.menu-category {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.menu-category h3 {
+    font-size: 1.35rem;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.menu-category ul {
+    list-style: none;
+}
+
+.menu-category li {
+    padding: 0.85rem 0;
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.menu-category li:last-child {
+    border-bottom: none;
+}
+
+.menu-category li strong {
+    font-size: 1.05rem;
+    color: var(--text-color);
+}
+
+.menu-category li p {
+    font-size: 0.875rem;
+    color: #6C757D;
+    margin-top: 0.25rem;
+}
+
+/* ==========================================================================
+   6. Section 4: Space & Events
+   ========================================================================== */
+.space-features {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.space-features h3 {
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.space-features ul {
+    list-style: none;
+}
+
+.space-features li {
+    font-size: 0.925rem;
+    margin-bottom: 0.75rem;
+    padding-left: 1.25rem;
+    position: relative;
+}
+
+.space-features li::before {
+    content: "•";
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.2rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+.space-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.events h3 {
+    font-size: 1.35rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.event-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--primary-color);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.event-card h4 {
+    font-size: 1.15rem;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+
+.event-card p {
+    font-size: 0.875rem;
+    margin-bottom: 0.35rem;
+}
+
+/* ==========================================================================
+   7. Section 5: Transport & Hours
+   ========================================================================== */
+#transport-hours {
+    background: var(--card-bg);
+}
+
+.location-details p {
+    font-size: 0.925rem;
+    margin-bottom: 0.75rem;
+}
+
+.map-placeholder {
+    width: 100%;
+    max-width: 100%;
+    min-height: 220px;
+    background-color: var(--bg-color);
+    border: 2px dashed var(--primary-color);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.map-placeholder-content .map-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.map-placeholder-content .map-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.map-placeholder-content .map-address {
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin: 0.25rem 0;
+}
+
+.map-placeholder-content .map-note {
+    font-size: 0.8rem;
+    color: #6C757D;
+}
+
+/* ==========================================================================
+   8. Section 6: FAQ
+   ========================================================================== */
+.faq-list {
+    margin-bottom: 2rem;
+}
+
+.faq-item {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+}
+
+.faq-item h4 {
+    min-height: var(--min-touch-size);
+    padding: 0.85rem 1rem;
+    font-size: 0.975rem;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+}
+
+.faq-item h4::after {
+    content: "+";
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    margin-left: 0.5rem;
+}
+
+.faq-item.active h4::after {
+    content: "−";
+}
+
+.faq-item p {
+    display: none;
+    padding: 0 1rem 1rem;
+    font-size: 0.875rem;
+    color: #4A4E69;
+    border-top: 1px solid rgba(234, 229, 217, 0.4);
+    padding-top: 0.75rem;
+}
+
+.faq-item.active p {
+    display: block;
+}
+
+.policy-notes {
+    background: #F4F1DE;
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.policy-notes h3 {
+    font-size: 1.1rem;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+
+.policy-notes ul {
+    padding-left: 1.2rem;
+    font-size: 0.875rem;
+}
+
+.policy-notes li {
+    margin-bottom: 0.5rem;
+}
+
+/* ==========================================================================
+   9. Controls & Footer
+   ========================================================================== */
+#back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: var(--min-touch-size);
+    height: var(--min-touch-size);
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   10. Desktop / Tablet Media Queries
+   ========================================================================== */
+@media (min-width: 768px) {
+    header .mobile-menu-toggle {
+        display: none;
+    }
+
+    header nav {
+        display: block !important;
+        position: static;
+        width: auto;
+        box-shadow: none;
+        border: none;
+        background: transparent;
+    }
+
+    header nav ul {
+        display: flex;
+        gap: 1rem;
+    }
+
+    header nav ul li a {
+        border: none;
+        padding: 0 0.5rem;
+    }
+
+    #hero {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    #hero .hero-content, #hero .hero-image {
+        flex: 1;
+    }
+
+    .about-images, .space-gallery {
+        flex-direction: row;
+    }
+
+    .events {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    .event-card {
+        margin-bottom: 0;
+    }
+}
